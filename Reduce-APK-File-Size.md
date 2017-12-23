@@ -22,3 +22,26 @@ android {
     }
 }
 ```
+
+## Exclude architecture
+You can also exclude the ARM or x86 architectures and build multiple APK's.
+
+**Excluding ARM**
+```gradle
+android {
+    ...
+    aaptOptions {
+        ignoreAssetsPattern "!arm"
+    }
+}
+```
+
+**Excluding x86**
+```gradle
+android {
+    ...
+    aaptOptions {
+        ignoreAssetsPattern "!x86"
+    }
+}
+```
